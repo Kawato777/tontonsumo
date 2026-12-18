@@ -1,0 +1,24 @@
+{
+  "1": {
+    "vib_threshold": 480.0,
+    "vib_max_delta": 750.0,
+    "tap_cooldown_ms": 110.0,
+    "mic_threshold_x2": 300.0,
+    "mic_threshold_x3": 680.0,
+    "mic_noise_floor_raw": 60.0,
+    "mic_max_raw_p2p": 1600.0
+  },
+  "2": {
+    "vib_threshold": 160.0,
+    "vib_max_delta": 600.0,
+    "tap_cooldown_ms": 110.0,
+    "mic_threshold_x2": 300.0,
+    "mic_threshold_x3": 680.0,
+    "mic_noise_floor_raw": 60.0,
+    "mic_max_raw_p2p": 1600.0
+  },
+  "audio": {
+    "beat_volume": 100.0,
+    "se_volume": 85.0
+  }
+}
