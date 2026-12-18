@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>息ぴったり！応援トントン相撲 3D — Web Demo (Keyboard + Mic &amp; BLE Monitor)</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <div class="stage-wrap">
+      <canvas id="gameCanvas" width="1280" height="780" aria-label="息ぴったり！応援トントン相撲 3D"></canvas>
+    </div>
+    <footer class="quick-bar">
+      <div class="quick-group">
+        <span class="badge badge-red">東・赤</span>
+        <span>叩く: <kbd>S</kbd>弱 <kbd>A</kbd>中 <kbd>D</kbd>強</span>
+        <span>掛け声: <kbd>W</kbd> / マイク</span>
+      </div>
+      <div class="quick-group">
+        <span class="badge badge-blue">西・青</span>
+        <span>叩く: <kbd>K</kbd>弱 <kbd>L</kbd>中 <kbd>J</kbd>強</span>
+        <span>掛け声: <kbd>O</kbd> / マイク</span>
+      </div>
+      <div class="quick-group">
+        <span class="badge badge-gold">共通</span>
+        <span><kbd>SPACE</kbd>開始 <kbd>C</kbd>校正 <kbd>M</kbd>音 <kbd>ESC</kbd>ホーム</span>
+      </div>
+    </footer>
+  </div>
+
+  <script src="sound.js"></script>
+  <script src="renderer3d.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
